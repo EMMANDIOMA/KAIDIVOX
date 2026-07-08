@@ -5,4 +5,11 @@ changes to your files and commit them to the repository. git add: This command
 adds a change in the working directory to the staging area. It tells Git that
 you want to include updates to a particular file in the next commit. However, it
 does not actually commit the changes; it just prepares them to be committed. git
-add name of the file git
+add (name of the file): This command adds a specific file to the staging area.
+It tells Git that git add . git commit -m "commit message": This command
+captures a snapshot of the project's currently staged changes. Committed
+snapshots can be thought of as "safe" versions of a project—Git will never
+change them unless you explicitly ask it to. The -m flag allows you to include a
+commit message inline, which describes the changes made in that commit. git
+branch -M main: This command renames the current branch to main. The -M flag is
+used to
