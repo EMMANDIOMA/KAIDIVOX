@@ -1,0 +1,8 @@
+git init: start a git project in the current directory. This command creates a
+new subdirectory named .git that contains all of your necessary repository files
+— a Git repository skeleton. After running this command, you can start tracking
+changes to your files and commit them to the repository. git add: This command
+adds a change in the working directory to the staging area. It tells Git that
+you want to include updates to a particular file in the next commit. However, it
+does not actually commit the changes; it just prepares them to be committed. git
+add name of the file git
